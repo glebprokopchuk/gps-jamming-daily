@@ -1,5 +1,7 @@
 # GPS jamming, daily
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=gps-jamming)
+
 Where aircraft reported low GPS accuracy yesterday, in 0.5-degree squares. One
 small JSON file, rebuilt every day from open flight-tracking data:
 [`data/latest.json`](data/latest.json).
